@@ -33,6 +33,7 @@ NetDoc Pro can read any CSV, Excel, or YAML file and map its columns to device p
 - Files must be accessible on a local path or UNC share
 - CSV and YAML: UTF-8 encoding
 - Excel: `.xlsx` format only (not `.xls`)
+- 
 
 ## Mappable device properties
 
@@ -49,6 +50,8 @@ NetDoc Pro can read any CSV, Excel, or YAML file and map its columns to device p
 | `status` | Online / offline state |
 | `notes` | Free-text notes |
 | `vendor` | Vendor name |
+<img width="422" height="185" alt="data_source2" src="https://github.com/user-attachments/assets/8623830e-f135-40ce-af0f-d38b983c68d6" />
+
 
 ## Related
 
