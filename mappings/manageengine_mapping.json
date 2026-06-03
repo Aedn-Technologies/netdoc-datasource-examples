@@ -1,0 +1,15 @@
+{
+  "name": "ManageEngine OpManager Export",
+  "format": "csv",
+  "bindKey": "ip",
+  "bindColumn": "IP Address",
+  "mappings": [
+    { "sourceColumn": "Display Name", "nodeProperty": "label" },
+    { "sourceColumn": "IP Address",   "nodeProperty": "ip" },
+    { "sourceColumn": "Vendor",       "nodeProperty": "vendor" },
+    { "sourceColumn": "OS",           "nodeProperty": "osVersion" },
+    { "sourceColumn": "Firmware",     "nodeProperty": "firmwareVersion" },
+    { "sourceColumn": "Status",       "nodeProperty": "status" }
+  ],
+  "refreshIntervalMin": 0
+}

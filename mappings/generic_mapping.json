@@ -1,0 +1,19 @@
+{
+  "name": "Generic Device Inventory",
+  "format": "csv",
+  "bindKey": "ip",
+  "bindColumn": "ip",
+  "mappings": [
+    { "sourceColumn": "label",           "nodeProperty": "label" },
+    { "sourceColumn": "ip",              "nodeProperty": "ip" },
+    { "sourceColumn": "mac",             "nodeProperty": "mac" },
+    { "sourceColumn": "vendor",          "nodeProperty": "vendor" },
+    { "sourceColumn": "model",           "nodeProperty": "model" },
+    { "sourceColumn": "osVersion",       "nodeProperty": "osVersion" },
+    { "sourceColumn": "firmwareVersion", "nodeProperty": "firmwareVersion" },
+    { "sourceColumn": "vlan",            "nodeProperty": "vlan" },
+    { "sourceColumn": "status",          "nodeProperty": "status" },
+    { "sourceColumn": "notes",           "nodeProperty": "notes" }
+  ],
+  "refreshIntervalMin": 0
+}

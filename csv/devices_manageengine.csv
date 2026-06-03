@@ -1,0 +1,6 @@
+Display Name,IP Address,Device Type,Vendor,OS,Firmware,Status
+Core-Switch,192.168.1.1,Switch,Cisco,IOS-XE 17.9.3,,Active
+Firewall,192.168.1.2,Firewall,Fortinet,FortiOS 7.4.1,,Active
+Access-SW-01,192.168.1.10,Switch,Cisco,IOS 15.2.7,,Active
+SRV-DC01,192.168.1.20,Server,Dell,Windows Server 2022,,Active
+AP-Floor1,192.168.1.30,Access Point,Ubiquiti,6.5.55,,Active

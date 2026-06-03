@@ -1,0 +1,12 @@
+{
+  "name": "DHCP Lease Export",
+  "format": "csv",
+  "bindKey": "ip",
+  "bindColumn": "IP Address",
+  "mappings": [
+    { "sourceColumn": "IP Address",  "nodeProperty": "ip" },
+    { "sourceColumn": "MAC Address", "nodeProperty": "mac" },
+    { "sourceColumn": "Hostname",    "nodeProperty": "label" }
+  ],
+  "refreshIntervalMin": 5
+}

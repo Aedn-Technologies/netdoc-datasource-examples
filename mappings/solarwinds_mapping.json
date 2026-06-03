@@ -1,0 +1,15 @@
+{
+  "name": "SolarWinds NPM Export",
+  "format": "csv",
+  "bindKey": "ip",
+  "bindColumn": "IPAddress",
+  "mappings": [
+    { "sourceColumn": "NodeName",    "nodeProperty": "label" },
+    { "sourceColumn": "IPAddress",   "nodeProperty": "ip" },
+    { "sourceColumn": "Vendor",      "nodeProperty": "vendor" },
+    { "sourceColumn": "MachineType", "nodeProperty": "model" },
+    { "sourceColumn": "OSVersion",   "nodeProperty": "osVersion" },
+    { "sourceColumn": "Status",      "nodeProperty": "status" }
+  ],
+  "refreshIntervalMin": 0
+}

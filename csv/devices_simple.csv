@@ -1,0 +1,6 @@
+ip,label,mac,vendor,model,osVersion,firmwareVersion,vlan,status,notes
+192.168.1.1,Core-Switch,AA:BB:CC:DD:EE:01,Cisco,Catalyst 9300,IOS-XE 17.9.3,,1,online,Core distribution switch
+192.168.1.2,Firewall,AA:BB:CC:DD:EE:02,Fortinet,FortiGate 100F,FortiOS 7.4.1,,1,online,Perimeter firewall
+192.168.1.10,Access-SW-01,AA:BB:CC:DD:EE:03,Cisco,Catalyst 2960,IOS 15.2.7,,10,online,Floor 1 access switch
+192.168.1.20,SRV-DC01,AA:BB:CC:DD:EE:04,Dell,PowerEdge R740,Windows Server 2022,,20,online,Primary domain controller
+192.168.1.30,AP-Floor1,AA:BB:CC:DD:EE:05,Ubiquiti,UniFi AP-AC-Pro,6.5.55,,30,online,Floor 1 wireless AP

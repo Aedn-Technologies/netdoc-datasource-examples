@@ -1,0 +1,54 @@
+# NetDoc Pro data source example — list of maps format
+# Each item in the list is one device.
+# Bind column: ip
+# See mappings/generic_mapping.json for the field mapping configuration.
+
+- ip: 192.168.1.1
+  label: Core-Switch
+  mac: "AA:BB:CC:DD:EE:01"
+  vendor: Cisco
+  model: Catalyst 9300
+  osVersion: IOS-XE 17.9.3
+  vlan: "1"
+  status: online
+  notes: Core distribution switch
+
+- ip: 192.168.1.2
+  label: Firewall
+  mac: "AA:BB:CC:DD:EE:02"
+  vendor: Fortinet
+  model: FortiGate 100F
+  osVersion: FortiOS 7.4.1
+  vlan: "1"
+  status: online
+  notes: Perimeter firewall
+
+- ip: 192.168.1.10
+  label: Access-SW-01
+  mac: "AA:BB:CC:DD:EE:03"
+  vendor: Cisco
+  model: Catalyst 2960
+  osVersion: IOS 15.2.7
+  vlan: "10"
+  status: online
+  notes: Floor 1 access switch
+
+- ip: 192.168.1.20
+  label: SRV-DC01
+  mac: "AA:BB:CC:DD:EE:04"
+  vendor: Dell
+  model: PowerEdge R740
+  osVersion: Windows Server 2022
+  vlan: "20"
+  status: online
+  notes: Primary domain controller
+
+- ip: 192.168.1.30
+  label: AP-Floor1
+  mac: "AA:BB:CC:DD:EE:05"
+  vendor: Ubiquiti
+  model: UniFi AP-AC-Pro
+  osVersion: "6.5.55"
+  vlan: "30"
+  status: online
+  notes: Floor 1 wireless AP

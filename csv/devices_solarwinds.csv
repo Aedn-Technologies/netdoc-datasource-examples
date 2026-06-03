@@ -1,0 +1,6 @@
+NodeName,IPAddress,Vendor,MachineType,OSVersion,Status,SysDescr
+Core-Switch,192.168.1.1,Cisco,Catalyst 9300,IOS-XE 17.9.3,Up,Cisco IOS-XE Software Version 17.9.3
+Firewall,192.168.1.2,Fortinet,FortiGate 100F,FortiOS 7.4.1,Up,Fortinet FortiGate-100F
+Access-SW-01,192.168.1.10,Cisco,Catalyst 2960,IOS 15.2.7,Up,Cisco IOS Software Version 15.2.7
+SRV-DC01,192.168.1.20,Dell,PowerEdge R740,Windows Server 2022,Up,Windows Server 2022 Datacenter
+AP-Floor1,192.168.1.30,Ubiquiti,UniFi AP-AC-Pro,6.5.55,Up,Linux 4.14
